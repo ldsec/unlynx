@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+> It is kept read-only for reference. No issues or pull requests will be accepted.
+
 <img align="right" src="https://github.com/ldsec/unlynx/blob/master/logo_unlynx_x3.png" width="280">
 
 [![Build Status](https://travis-ci.com/ldsec/unlynx.svg?branch=master)](https://travis-ci.com/ldsec/unlynx) [![Go Report Card](https://goreportcard.com/badge/github.com/ldsec/unlynx)](https://goreportcard.com/report/github.com/ldsec/unlynx)
